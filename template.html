@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="$lang">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>$title</title>
+  <meta name="description" content="$description">
+  $canonical
+  <link rel="stylesheet" href="assets/css/personal.css">
+  <script src="assets/js/personal.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="masthead"><span>Research &amp; selected work</span></div>
+  <div class="layout" id="top">
+    <header class="identity">
+      $profile
+    </header>
+    <div class="reading-column">
+      <nav class="section-nav" aria-label="Main navigation">
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="section-links">Explore this page <span aria-hidden="true">+</span></button>
+        <div id="section-links">$navigation</div>
+      </nav>
+      <main id="main">$sections</main>
+      <footer><a href="#top">Back to top</a></footer>
+    </div>
+  </div>
+</body>
+</html>

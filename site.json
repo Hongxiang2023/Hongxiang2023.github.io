@@ -1,0 +1,193 @@
+{
+  "name": "Hongxiang Fu",
+  "position": "Ph.D. Student in Bioengineering",
+  "affiliation": "University of Pennsylvania",
+  "email": "fhx@seas.upenn.edu",
+  "language": "en",
+  "description": "Hongxiang Fu \u2014 bioengineering, DNA methylation, and interpretable machine learning.",
+  "about": [
+    "I am a Ph.D. student in Bioengineering at the University of Pennsylvania, mentored by Dr. Wanding Zhou. I develop computational methods to understand DNA methylation and connect epigenomic variation with cell identity and biological function. My research focuses on interpretable representation learning for sparse DNA methylomes, joint spatial methylome and transcriptome analysis, and multimodal learning that connects methylation with biological text."
+  ],
+  "links": [
+    {
+      "label": "LinkedIn",
+      "url": "https://www.linkedin.com/in/hongxiang-fu-921438294/"
+    },
+    {
+      "label": "Google Scholar",
+      "url": "https://scholar.google.com/citations?user=gbXHjJwAAAAJ"
+    },
+    {
+      "label": "GitHub",
+      "url": "https://github.com/Hongxiang2023"
+    }
+  ],
+  "experience": [
+    {
+      "title": "Graduate Researcher | Wanding Zhou Lab",
+      "organization": "University of Pennsylvania",
+      "dates": "2023\u2013Present"
+    },
+    {
+      "title": "Research Intern | Hongyu Zhao Lab",
+      "organization": "Yale University",
+      "dates": "2022\u20132023"
+    },
+    {
+      "title": "Research Assistant | Matteo Pellegrini Lab",
+      "organization": "University of California, Los Angeles",
+      "dates": "2021\u20132023"
+    },
+    {
+      "title": "Summer Research Intern | Kun Li Lab",
+      "organization": "Tsinghua University, McGovern Institute",
+      "dates": "Summer 2021"
+    },
+    {
+      "title": "Research Assistant | Aydogan Ozcan Lab",
+      "organization": "University of California, Los Angeles",
+      "dates": "2019\u20132020"
+    }
+  ],
+  "education": [
+    {
+      "title": "Ph.D. in Bioengineering",
+      "organization": "University of Pennsylvania",
+      "dates": "2023\u2013Expected graduation: May 2028"
+    },
+    {
+      "title": "B.S. in Computational & Systems Biology",
+      "organization": "University of California, Los Angeles",
+      "dates": "2019\u20132023"
+    },
+    {
+      "title": "B.S. in Statistics",
+      "organization": "University of California, Los Angeles",
+      "dates": "2019\u20132023"
+    }
+  ],
+  "publications": [
+    {
+      "title": "MethScope: Representation Learning of Sparse DNA Methylome via Recurrent Pattern Encoding",
+      "authors": "Fu H*, Xu H*, Lee CN, Cloud C, Deng Y\u2020, Zhou W\u2020",
+      "venue": "Manuscript under revision",
+      "image": "assets/media/publications/methscope.png",
+      "badge": "Manuscript",
+      "links": [],
+      "tool_url": "https://zhou-lab.github.io/methscope-cli/",
+      "repository": "zhou-lab/methscope-cli"
+    },
+    {
+      "title": "Spatial joint profiling of DNA methylome and transcriptome in tissues",
+      "authors": "Lee CN*\u2020, Fu H*, Cardilla A, Zhou W\u2020, Deng Y\u2020",
+      "venue": "Nature",
+      "year": "2025",
+      "image": "assets/media/publications/spatial.png",
+      "badge": "Nature",
+      "links": [
+        {
+          "label": "HTML",
+          "url": "https://www.nature.com/articles/s41586-025-09478-x"
+        }
+      ],
+      "tool_url": "https://github.com/zhou-lab/Spatial-DMT-2024",
+      "repository": "zhou-lab/Spatial-DMT-2024",
+      "tool_label": "Code"
+    },
+    {
+      "title": "KnowYourCG: Facilitating base-level sparse methylome interpretation",
+      "authors": "Goldberg DC*, Fu H*, Atkins D, Moyer E, Lee CN, Deng Y, Zhou W\u2020",
+      "venue": "Science Advances",
+      "year": "2025",
+      "image": "assets/media/publications/knowyourcg.jpg",
+      "badge": "Science Advances",
+      "links": [
+        {
+          "label": "HTML",
+          "url": "https://www.science.org/doi/10.1126/sciadv.adw3027"
+        }
+      ],
+      "tool_url": "https://github.com/zhou-lab/knowYourCG",
+      "repository": "zhou-lab/knowYourCG"
+    },
+    {
+      "title": "The response to influenza vaccination is associated with DNA methylation-driven regulation of T cell innate antiviral pathways",
+      "authors": "Fu H, Pickering H, Rubbi L, Ross TM, Zhou W, Reed EF, Pellegrini M\u2020",
+      "venue": "Clinical Epigenetics",
+      "year": "2024",
+      "image": "assets/media/publications/influenza.png",
+      "badge": "Clinical Epigenetics",
+      "links": [
+        {
+          "label": "HTML",
+          "url": "https://link.springer.com/article/10.1186/s13148-024-01730-x"
+        }
+      ]
+    },
+    {
+      "title": "Longitudinal analysis of influenza vaccination implicates regulation of RIG-I signaling by DNA methylation",
+      "authors": "Fu H, Pickering H, Rubbi L, Ross TM, Reed EF, Pellegrini M\u2020",
+      "venue": "Scientific Reports",
+      "year": "2024",
+      "badge": "Scientific Reports",
+      "image": "assets/media/publications/scientific-reports.png",
+      "links": [
+        {
+          "label": "HTML",
+          "url": "https://www.nature.com/articles/s41598-024-51665-9"
+        }
+      ]
+    },
+    {
+      "title": "Deep Learning-Based Holographic Polarization Microscopy",
+      "authors": "Liu T, de Haan K, Bai B, Rivenson Y, Luo Y, Wang H, Karalli D, Fu H, Zhang Y, FitzGerald J, Ozcan A\u2020",
+      "venue": "ACS Photonics",
+      "year": "2020",
+      "image": "assets/media/publications/holography.jpg",
+      "badge": "ACS Photonics",
+      "links": [
+        {
+          "label": "HTML",
+          "url": "https://pubs.acs.org/doi/10.1021/acsphotonics.0c01051"
+        }
+      ]
+    }
+  ],
+  "publication_note": "* Equal contribution. \u2020 Corresponding author.",
+  "theme": "classic",
+  "background": "none",
+  "section_order": [
+    "about",
+    "publications",
+    "experience",
+    "education"
+  ],
+  "avatar": "assets/media/hongxiang-fu-portrait.jpg",
+  "inline_links": [
+    {
+      "label": "Dr. Wanding Zhou",
+      "url": "https://zhou-lab.github.io/"
+    },
+    {
+      "label": "Wanding Zhou Lab",
+      "url": "https://github.com/zhou-lab"
+    },
+    {
+      "label": "Hongyu Zhao Lab",
+      "url": "https://zhaocenter.org/"
+    },
+    {
+      "label": "Matteo Pellegrini Lab",
+      "url": "https://www.pellegrini.mcdb.ucla.edu/"
+    },
+    {
+      "label": "Kun Li Lab",
+      "url": "https://life.tsinghua.edu.cn/lifeen/info/1035/1344.htm"
+    },
+    {
+      "label": "Aydogan Ozcan Lab",
+      "url": "https://research.seas.ucla.edu/ozcan/"
+    }
+  ],
+  "site_url": "https://hongxiang2023.github.io/"
+}
